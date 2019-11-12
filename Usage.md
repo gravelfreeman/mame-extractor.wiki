@@ -21,3 +21,5 @@
 - Delete the "_board" folder with useless roms
 
 *If you want to keep your roms in a different folder than the original Mame folder, which I don't recommended to, don't forget to copy the CHD folder that's associated with your rom. The bat files aren't meant for you to put the games in a different folder so yes this is manual and will take some time. For compatibility issues and saving your disk space we recommended to leave all the Mame roms and the same folder.
+
+*This works no matter if you're using a merged, non-merged or split romset.
